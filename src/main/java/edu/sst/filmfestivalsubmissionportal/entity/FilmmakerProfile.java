@@ -1,3 +1,4 @@
+
 package edu.sst.filmfestivalsubmissionportal.entity;
 
 import jakarta.persistence.*;
@@ -6,12 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 @Entity
-@Table(
-    name = "filmmaker_profiles",
-    uniqueConstraints = {
-        @UniqueConstraint(columnNames = "email")
-    }
-)
+@Table(name = "filmmaker_profiles")
 public class FilmmakerProfile {
 
     @Id

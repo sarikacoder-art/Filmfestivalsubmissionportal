@@ -4,14 +4,13 @@ import edu.sst.filmfestivalsubmissionportal.dto.FilmEntryCreateRequest;
 import edu.sst.filmfestivalsubmissionportal.dto.FilmEntryReplaceRequest;
 import edu.sst.filmfestivalsubmissionportal.dto.FilmEntryPatchRequest;
 import edu.sst.filmfestivalsubmissionportal.dto.FilmEntryResponse;
-
-import java.util.List;
+import edu.sst.filmfestivalsubmissionportal.dto.FilmEntryPageResponse;
 
 public interface FilmEntryService {
 
     FilmEntryResponse create(FilmEntryCreateRequest request);
 
-    List<FilmEntryResponse> findAll();
+    FilmEntryPageResponse findAll(int page, int size);
 
     FilmEntryResponse findById(Long id);
 
@@ -19,7 +18,7 @@ public interface FilmEntryService {
 
     FilmEntryResponse patch(Long id, FilmEntryPatchRequest request);
 
-    List<FilmEntryResponse> searchByTag(String tag);
+    FilmEntryPageResponse searchByTag(String tag, int page, int size);
 
-    List<FilmEntryResponse> findByOwnerId(Long ownerId);
+    FilmEntryPageResponse findByOwnerId(Long ownerId, int page, int size);
 }
